@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Order Records | Admin Panel</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="Image/Gemini_Generated_Image_66myr66myr66myr6.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/PREVIOUS.css">
+</head>
+<body>
+
+    <div class="header">
+        <img src="Image/Gemini_Generated_Image_66myr66myr66myr6.png" style="height: 60px;">
+        <h1>Order Records</h1>
+        <p style="color: var(--secondary);">H & A Grocery Management</p>
+    </div>
+
+    <a href="admin_dashboard.html" class="back-btn">
+        <i class="fas fa-arrow-left"></i> Back to Dashboard
+    </a>
+
+    <div class="container">
+        <table>
+            <thead>
+                <tr>
+                    <th>Customer</th>
+                    <th>Phone</th>
+                    <th>Address</th>
+                    <th>Bill Amount</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="recordsTableBody">
+                </tbody>
+        </table>
+        <div id="noData" class="empty-msg" style="display: none;">No records found.</div>
+    </div>
+
+    <script src="JS/previous.js"></script>
+</body>
+</html>

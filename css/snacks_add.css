@@ -1,0 +1,159 @@
+:root{
+    --primary:#7c3aed;
+    --secondary:#22d3ee;
+    --dark:#0f172a;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background:linear-gradient(135deg,var(--dark),#020617);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+}
+
+/* Floating background */
+.bg{
+    position:absolute;
+    width:220px;
+    height:220px;
+    background:linear-gradient(135deg,var(--primary),var(--secondary));
+    opacity:0.25;
+    border-radius:30px;
+    filter:blur(45px);
+    animation:float 10s infinite alternate;
+}
+.bg.one{top:10%;left:10%}
+.bg.two{bottom:10%;right:10%;animation-delay:3s}
+
+@keyframes float{
+    from{transform:translateY(0)}
+    to{transform:translateY(60px)}
+}
+
+/* Card */
+.card{
+    width:430px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(25px);
+    border-radius:25px;
+    padding:40px;
+    color:white;
+    box-shadow:0 40px 80px rgba(0,0,0,0.5);
+    animation:scaleIn 0.8s ease;
+    z-index:5;
+}
+
+@keyframes scaleIn{
+    from{transform:scale(0.8);opacity:0}
+    to{transform:scale(1);opacity:1}
+}
+
+.card h1{
+    text-align:center;
+    margin-bottom:25px;
+    font-size: 1.6rem;
+}
+
+/* Inputs */
+.input-box{
+    margin-bottom:18px;
+}
+
+.input-box input{
+    width:100%;
+    padding:14px;
+    border-radius:12px;
+    border:2px solid transparent;
+    outline:none;
+    font-size:15px;
+    transition:0.3s;
+    background: white;
+    color: #333;
+}
+
+.input-box input:focus{
+    border-color:var(--secondary);
+    transform:scale(1.02);
+}
+
+/* File Upload */
+.file-box{
+    display: block;
+    border: 2px dashed var(--secondary);
+    padding: 20px;
+    text-align: center;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.4s;
+    background: rgba(255,255,255,0.03);
+}
+
+.file-box:hover{
+    background:rgba(34,211,238,0.1);
+    transform:scale(1.02);
+}
+
+.file-box input{
+    display:none;
+}
+
+.file-box i{
+    display: block;
+    font-size:30px;
+    margin-bottom: 10px;
+    font-style: normal;
+}
+
+/* Image Preview */
+.preview{
+    margin-top:15px;
+    display:none;
+    text-align:center;
+}
+
+.preview img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+    border: 2px solid var(--secondary);
+}
+
+/* Button */
+.btn{
+    width:100%;
+    margin-top:22px;
+    padding:14px;
+    border:none;
+    border-radius:50px;
+    font-weight:600;
+    font-size:16px;
+    background:linear-gradient(135deg,var(--primary),var(--secondary));
+    color:white;
+    cursor:pointer;
+    transition:0.4s;
+}
+
+.btn:hover{
+    transform:translateY(-4px);
+    box-shadow:0 15px 40px rgba(124,58,237,0.5);
+}
+
+.back{
+    display:block;
+    margin-top:16px;
+    text-align:center;
+    color:#cbd5f5;
+    text-decoration:none;
+    font-size:14px;
+}

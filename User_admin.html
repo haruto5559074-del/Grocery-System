@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated Auth System</title>
+    <link rel="icon" type="image/png" href="Image/Gemini_Generated_Image_66myr66myr66myr6.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/user_admin.css">
+</head>
+<body>
+
+<div class="box-container">
+    <div class="bg-box"></div>
+    <div class="bg-box"></div>
+    <div class="bg-box"></div>
+    <div class="bg-box"></div>
+</div>
+
+<div class="auth" id="authContainer">
+    <div class="info-panel" id="mainPanel">
+        <h1 id="panelTitle">New Here?</h1>
+        <p id="panelText">Sign up and start your journey with our professional system.</p>
+        <button class="ghost-btn" id="toggleBtn" onclick="toggleAuth()">Sign Up</button>
+    </div>
+
+    <!-- Login Form -->
+    <div class="form-box">
+        <img style="height: 70px; width: 70px; margin-top: -20px;" src="Image/Gemini_Generated_Image_66myr66myr66myr6.png" alt="">
+        <h2>Welcome Back</h2>
+        <div class="role-tabs">
+            <span class="active" onclick="changeRole(this, 'User')">User</span>
+            <span onclick="changeRole(this, 'Admin')">Admin</span>
+        </div>
+        <div class="field">
+            <i class="fa fa-envelope"></i>
+            <input type="email" id="loginEmail" placeholder="Email Address">
+        </div>
+        <div class="field">
+            <i class="fa fa-lock"></i>
+            <input type="password" id="loginPass" placeholder="Password">
+            <i class="fa fa-eye toggle-pass" onclick="togglePass('loginPass')"></i>
+        </div>
+        <button class="submit-btn" onclick="handleLogin()">Sign In</button>
+    </div>
+
+    <!-- Register Form -->
+    <div class="form-box">
+        <img style="height: 50px; width: 50px; margin-top: -20px;" src="Image/Gemini_Generated_Image_66myr66myr66myr6.png" alt="">
+        <h2>Create Account</h2>
+        <div class="role-tabs">
+            <span class="active" onclick="changeRole(this, 'User')">User</span>
+            <span onclick="changeRole(this, 'Admin')">Admin</span>
+        </div>
+        <div class="field">
+            <i class="fa fa-user"></i>
+            <input type="text" id="regName" placeholder="Full Name">
+        </div>
+        <div class="field">
+            <i class="fa fa-envelope"></i>
+            <input type="email" id="regEmail" placeholder="Email Address">
+        </div>
+        <div class="field">
+            <i class="fa fa-lock"></i>
+            <input type="password" id="regPass" placeholder="Password">
+            <i class="fa fa-eye toggle-pass" onclick="togglePass('regPass')"></i>
+        </div>
+        <button class="submit-btn" onclick="handleRegister()">Register</button>
+    </div>
+</div>
+
+<script src="JS/user_admin.js"></script>
+</body>
+</html>

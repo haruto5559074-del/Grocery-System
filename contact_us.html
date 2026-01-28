@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - H & A Grocery System</title>
+    <link rel="icon" type="Image/png" href="Image/Gemini_Generated_Image_66myr66myr66myr6.png">
+    <link rel="stylesheet" href="css/contact_us.css">
+</head>
+<body>
+    <header>
+        <img style="height: 40px; width: 40px;" src="Image/Gemini_Generated_Image_66myr66myr66myr6.png" alt="logo">
+        <h1>H & A Grocery System</h1>
+        <nav>
+            <a href="home_page.html">Home</a>
+            <a href="#" onclick="logout()">Logout</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Contact Section -->
+        <section>
+            <h2>Contact Us</h2>
+            <p>We are here to assist you! Please fill out the form below and we will get back to you as soon as possible.</p>
+
+            <form class="contact-form" onsubmit="submitForm(event)">
+                <input type="text" id="contactName" placeholder="Your Name" required>
+                <input type="email" id="contactEmail" placeholder="Your Email" required>
+                <textarea id="contactMessage" placeholder="Your Message" required></textarea>
+                <button class="submit-btn" type="submit">Send Message</button>
+            </form>
+        </section>
+
+        <!-- Location Section -->
+        <section>
+            <h2>Our Location</h2>
+            <p>Visit our main store at the heart of the city. Find us easily on the map below:</p>
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.835433632187!2d90.38827041541035!3d23.749910394589033!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755c7b3e09d5f43%3A0x45b0f1c0d59e1c9d!2sDhaka%2C%20Bangladesh!5e0!3m2!1sen!2sbd!4v1690000000000!5m2!1sen!2sbd"
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2025 H & A Grocery System. All Rights Reserved.
+    </footer>
+
+    <script src="JS/contact_us.js"></script>
+</body>
+</html>

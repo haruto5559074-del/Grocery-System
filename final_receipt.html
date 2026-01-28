@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Order Confirmed | H & A Grocery</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="Image/Gemini_Generated_Image_66myr66myr66myr6.png">
+    <link rel="stylesheet" href="css/final_receipt.css">
+</head>
+<body>
+
+    <div class="receipt-box">
+        <div class="header-top">
+            <img style="height: 45px; width: 45px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.1);" 
+                 src="Image/Gemini_Generated_Image_66myr66myr66myr6.png" alt="Logo">
+        </div>
+        
+        <div class="success-icon">✅</div>
+        <h2>ORDER PLACED!</h2>
+        
+        <div class="details-container">
+            <div class="detail-item">
+                <span class="detail-label">Customer Name</span>
+                <span class="detail-value" id="resName">---</span>
+            </div>
+            <div class="detail-item">
+                <span class="detail-label">Phone Number</span>
+                <span class="detail-value" id="resPhone">---</span>
+            </div>
+            <div class="detail-item">
+                <span class="detail-label">Delivery Address</span>
+                <span class="detail-value" id="resAddress">---</span>
+            </div>
+            <div class="detail-item" style="border: none;">
+                <span class="detail-label">Total Amount (COD)</span>
+                <div class="total-bill" id="resTotal">Rs. 0</div>
+            </div>
+        </div>
+
+        <p class="thank-you">Thank you for shopping with H & A Grocery!</p>
+        
+        <button class="home-btn" onclick="finishOrder()">Done & Return Home</button>
+    </div>
+    <script src="JS/final_receipt.js"></script>
+</body>
+</html>

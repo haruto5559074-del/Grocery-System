@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Fruits | H & A Grocery System</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="Image/Gemini_Generated_Image_66myr66myr66myr6.png">
+<link rel="stylesheet" href="css/fruits.css">
+</head>
+<body>
+
+<header>
+    <div style="display:flex; align-items:center;">
+        <img style="height: 40px; width: 40px; margin-right: 15px;" src="Image/Gemini_Generated_Image_66myr66myr66myr6.png" alt="">
+        <h1>H & A Grocery</h1>
+    </div>
+    <nav>
+        <a href="home_page.html">Home</a>
+        <a href="main_menu.html">Main Menu</a>
+        <a href="cart.html">🛒 Cart (<span id="cartCount">0</span>)</a>
+        <a href="#" onclick="logout()" style="color: #fca5a5;">Logout</a>
+    </nav>
+</header>
+
+<main>
+    <h2>Fresh Fruits Gallery</h2>
+    <p>Healthy, fresh and organic fruits for your daily needs</p>
+
+    <div class="fruit-grid" id="fruitGrid">
+        <div class="fruit-card">
+            <img src="Image/apple.jpg" alt="Apple">
+            <h3>Apple</h3>
+            <p>Fresh red apples</p>
+            <div class="price">350</div>
+            <button class="btn" onclick="addToCart('Apple', 350)">Add to Cart</button>
+        </div>
+
+        <div class="fruit-card">
+            <img src="Image/banana.jpeg" alt="Banana">
+            <h3>Banana</h3>
+            <p>Organic bananas</p>
+            <div class="price">200</div>
+            <button class="btn" onclick="addToCart('Banana', 200)">Add to Cart</button>
+        </div>
+
+        <div class="fruit-card">
+            <img src="Image/orange.jpg" alt="Orange">
+            <h3>Orange</h3>
+            <p>Juicy oranges</p>
+            <div class="price">300</div>
+            <button class="btn" onclick="addToCart('Orange', 300)">Add to Cart</button>
+        </div>
+
+        <div class="fruit-card">
+            <img src="Image/grapes.jpg" alt="Grapes">
+            <h3>Grapes</h3>
+            <p>Sweet grapes</p>
+            <div class="price">400</div>
+            <button class="btn" onclick="addToCart('Grapes', 400)">Add to Cart</button>
+        </div>
+
+        <div class="fruit-card">
+            <img src="Image/mango.jpg" alt="Mango">
+            <h3>Mango</h3>
+            <p>Seasonal mangoes</p>
+            <div class="price">450</div>
+            <button class="btn" onclick="addToCart('Mango', 450)">Add to Cart</button>
+        </div>
+
+        <div class="fruit-card">
+            <img src="Image/pine apple.jpg" alt="Pineapple">
+            <h3>Pineapple</h3>
+            <p>Imported pineapple</p>
+            <div class="price">500</div>
+            <button class="btn" onclick="addToCart('Pineapple', 500)">Add to Cart</button>
+        </div>
+
+        <div class="fruit-card">
+            <img src="Image/straw.jpg" alt="Strawberry">
+            <h3>Strawberry</h3>
+            <p>Fresh strawberries</p>
+            <div class="price">600</div>
+            <button class="btn" onclick="addToCart('Strawberry', 600)">Add to Cart</button>
+        </div>
+
+        <div class="fruit-card">
+            <img src="Image/water melon.jpg" alt="Watermelon">
+            <h3>Watermelon</h3>
+            <p>Fresh watermelon</p>
+            <div class="price">120</div>
+            <button class="btn" onclick="addToCart('Watermelon', 120)">Add to Cart</button>
+        </div>
+
+        <div class="fruit-card">
+            <img src="Image/peach.jpg" alt="Peach">
+            <h3>Peach</h3>
+            <p>Juicy peaches</p>
+            <div class="price">380</div>
+            <button class="btn" onclick="addToCart('Peach', 380)">Add to Cart</button>
+        </div>
+
+        <div class="fruit-card">
+            <img src="Image/pear.jpg" alt="Pear">
+            <h3>Pear</h3>
+            <p>Fresh pears</p>
+            <div class="price">360</div>
+            <button class="btn" onclick="addToCart('Pear', 360)">Add to Cart</button>
+        </div>
+
+        <div class="fruit-card">
+            <img src="Image/cherry.jpg" alt="Cherry">
+            <h3>Cherry</h3>
+            <p>Sweet cherries</p>
+            <div class="price">900</div>
+            <button class="btn" onclick="addToCart('Cherry', 900)">Add to Cart</button>
+        </div>
+
+        <div class="fruit-card">
+            <img src="Image/pomrn.jpg" alt="Pomegranate">
+            <h3>Pomegranate</h3>
+            <p>Fresh pomegranates</p>
+            <div class="price">500</div>
+            <button class="btn" onclick="addToCart('Pomegranate', 500)">Add to Cart</button>
+        </div>
+
+        <div class="fruit-card">
+            <img src="Image/kiwi.jpg" alt="Kiwi">
+            <h3>Kiwi</h3>
+            <p>Imported kiwi</p>
+            <div class="price">650</div>
+            <button class="btn" onclick="addToCart('Kiwi', 650)">Add to Cart</button>
+        </div>
+
+        <div class="fruit-card">
+            <img src="Image/papaya.jpg" alt="Papaya">
+            <h3>Papaya</h3>
+            <p>Healthy papaya</p>
+            <div class="price">180</div>
+            <button class="btn" onclick="addToCart('Papaya', 180)">Add to Cart</button>
+        </div>
+
+        <div class="fruit-card">
+            <img src="Image/guava.jpg" alt="Guava">
+            <h3>Guava</h3>
+            <p>Fresh guava</p>
+            <div class="price">220</div>
+            <button class="btn" onclick="addToCart('Guava', 220)">Add to Cart</button>
+        </div>
+
+        <div class="fruit-card">
+            <img src="Image/plum.jpg" alt="Plum">
+            <h3>Plum</h3>
+            <p>Sweet plums</p>
+            <div class="price">420</div>
+            <button class="btn" onclick="addToCart('Plum', 420)">Add to Cart</button>
+        </div>
+
+        <div class="fruit-card">
+            <img src="Image/lemon.jpg" alt="Lemon">
+            <h3>Lemon</h3>
+            <p>Fresh lemons</p>
+            <div class="price">160</div>
+            <button class="btn" onclick="addToCart('Lemon', 160)">Add to Cart</button>
+        </div>
+
+        <div class="fruit-card">
+            <img src="Image/coconut.jpg" alt="Coconut">
+            <h3>Coconut</h3>
+            <p>Fresh coconuts</p>
+            <div class="price">120</div>
+            <button class="btn" onclick="addToCart('Coconut', 120)">Add to Cart</button>
+        </div>
+
+        <div class="fruit-card">
+            <img src="Image/avocado.jpg" alt="Avocado">
+            <h3>Avocado</h3>
+            <p>Imported avocado</p>
+            <div class="price">700</div>
+            <button class="btn" onclick="addToCart('Avocado', 700)">Add to Cart</button>
+        </div>
+
+        <div class="fruit-card">
+            <img src="Image/blue berry.jpg" alt="Blueberry">
+            <h3>Blueberry</h3>
+            <p>Fresh blueberries</p>
+            <div class="price">1000</div>
+            <button class="btn" onclick="addToCart('Blueberry', 1000)">Add to Cart</button>
+        </div>
+
+    </div>
+</main>
+
+<footer>
+    &copy; 2025 H & A Grocery System | All Rights Reserved
+</footer>
+
+<script src="JS/fruits.js"></script>
+
+</body>
+</html>

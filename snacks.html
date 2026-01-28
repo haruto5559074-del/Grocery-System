@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Snacks | H & A Grocery System</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="Image/Gemini_Generated_Image_66myr66myr66myr6.png">
+<link rel="stylesheet" href="css/snacks.css">
+</head>
+<body>
+
+<header>
+    <img style="height:40px;width:40px;" src="Image/Gemini_Generated_Image_66myr66myr66myr6.png">
+    <h1 style="margin-left: -470px;">H & A Grocery System</h1>
+    <nav>
+        <a href="home_page.html">Home</a>
+        <a href="main_menu.html">Main Menu</a>
+        <a href="cart.html">🛒 Cart (<span id="cartCount">0</span>)</a>
+        <a href="#" onclick="logout()">Logout</a>
+    </nav>
+</header>
+
+<main>
+    <h2>Delicious Snacks</h2>
+    <p>Tasty snacks for your cravings anytime</p>
+
+    <div class="veg-grid" id="snacksDisplayArea">
+
+        <div class="veg-card">
+            <img src="image/snaks/potato chips.jpg">
+            <h3>Potato Chips</h3>
+            <p>Crispy salted chips</p>
+            <div class="price">120</div>
+            <button class="btn" onclick="addToCart('Potato Chips',120)">Add to Cart</button>
+        </div>
+
+        <div class="veg-card">
+            <img src="image/snaks/biscuits.jpg">
+            <h3>Biscuits</h3>
+            <p>Crunchy tea biscuits</p>
+            <div class="price">80</div>
+            <button class="btn" onclick="addToCart('Biscuits',80)">Add to Cart</button>
+        </div>
+
+        <div class="veg-card">
+            <img src="image/snaks/chocolate.jpg">
+            <h3>Chocolate</h3>
+            <p>Sweet milk chocolate</p>
+            <div class="price">150</div>
+            <button class="btn" onclick="addToCart('Chocolate',150)">Add to Cart</button>
+        </div>
+
+        <div class="veg-card">
+            <img src="image/snaks/cookies.jpg">
+            <h3>Cookies</h3>
+            <p>Fresh baked cookies</p>
+            <div class="price">130</div>
+            <button class="btn" onclick="addToCart('Cookies',130)">Add to Cart</button>
+        </div>
+
+        <div class="veg-card">
+            <img src="image/snaks/namkeen.jpg">
+            <h3>Namkeen</h3>
+            <p>Spicy mix namkeen</p>
+            <div class="price">110</div>
+            <button class="btn" onclick="addToCart('Namkeen',110)">Add to Cart</button>
+        </div>
+
+        <div class="veg-card">
+            <img src="image/snaks/pop corn.jpg">
+            <h3>Popcorn</h3>
+            <p>Butter popcorn</p>
+            <div class="price">90</div>
+            <button class="btn" onclick="addToCart('Popcorn',90)">Add to Cart</button>
+        </div>
+
+        <div class="veg-card">
+            <img src="image/snaks/nachos.jpg">
+            <h3>Nachos</h3>
+            <p>Cheesy nachos</p>
+            <div class="price">140</div>
+            <button class="btn" onclick="addToCart('Nachos',140)">Add to Cart</button>
+        </div>
+
+        <div class="veg-card">
+            <img src="image/snaks/slice ckaes.jpg">
+            <h3>Cake Slice</h3>
+            <p>Soft cream cake</p>
+            <div class="price">160</div>
+            <button class="btn" onclick="addToCart('Cake Slice',160)">Add to Cart</button>
+        </div>
+
+        <div class="veg-card">
+            <img src="image/snaks/instant noodles.jpg">
+            <h3>Instant Noodles</h3>
+            <p>Quick snack noodles</p>
+            <div class="price">70</div>
+            <button class="btn" onclick="addToCart('Instant Noodles',70)">Add to Cart</button>
+        </div>
+
+        <div class="veg-card">
+            <img src="image/snaks/samosa.jpg">
+            <h3>Samosa</h3>
+            <p>Fresh fried samosa</p>
+            <div class="price">50</div>
+            <button class="btn" onclick="addToCart('Samosa',50)">Add to Cart</button>
+        </div>
+
+    </div>
+</main>
+
+<footer>
+    &copy; 2025 H & A Grocery System | All Rights Reserved
+</footer>
+
+<script src="JS/snacks.js"></script>
+
+</body>
+</html>

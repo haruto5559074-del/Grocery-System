@@ -1,0 +1,83 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Segoe UI", Arial, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background: linear-gradient(135deg,#7c3aed,#4f46e5);
+    animation:bgMove 8s infinite alternate;
+}
+
+@keyframes bgMove{
+    from{background-position:left;}
+    to{background-position:right;}
+}
+
+.container{
+    background:white;
+    width:420px;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 25px 50px rgba(0,0,0,0.3);
+    text-align:center;
+    animation:fadeIn 1s ease;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(-20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+h1{
+    color:#4c1d95;
+    margin-bottom:10px;
+}
+
+p{
+    color:#6b7280;
+    margin-bottom:30px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:15px;
+}
+
+.btn{
+    padding:16px;
+    border:none;
+    border-radius:12px;
+    font-size:15px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+    color:white;
+}
+
+.btn:hover{
+    transform:scale(1.07);
+}
+
+.fruits{ background:#16a34a; }
+.vegetables{ background:#22c55e; }
+.dairy{ background:#2563eb; }
+.snacks{ background:#f97316; }
+
+.back{
+    margin-top:25px;
+    background:#0f172a;
+    width:100%;
+}
+
+footer{
+    margin-top:20px;
+    font-size:13px;
+    color:#9ca3af;
+}

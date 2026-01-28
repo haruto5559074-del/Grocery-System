@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Add Dairy Products | Admin</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="Image/Gemini_Generated_Image_66myr66myr66myr6.png">
+<link rel="stylesheet" href="css/dairy_add.css">
+</head>
+
+<body>
+
+<div class="bg one"></div>
+<div class="bg two"></div>
+
+<div class="card">
+    <div style="text-align: center; margin-bottom: 10px;">
+        <img style="height: 50px; width: 50px;" src="Image/Gemini_Generated_Image_66myr66myr66myr6.png" alt="">
+    </div>
+    <h1>🥛 Add Dairy Products</h1>
+
+    <div class="input-box">
+        <input type="text" id="dairyName" placeholder="Product Name (e.g. Cheese)">
+    </div>
+
+    <div class="input-box">
+        <input type="number" id="dairyPrice" placeholder="Price (Rs.)">
+    </div>
+
+    <label class="file-box" id="uploadLabel">
+        <i>📷</i>
+        <p>Click to Upload Dairy Image</p>
+        <input type="file" id="dairyImage" accept="image/*" onchange="previewDairyImage(event)">
+    </label>
+
+    <div class="preview" id="previewBox">
+        <img id="previewImg" src="">
+        <p style="font-size: 12px; color: var(--secondary); margin-top: 5px;">Image Selected ✅</p>
+    </div>
+
+    <button class="btn" onclick="saveDairy()">Add Dairy Product</button>
+
+    <a class="back" href="add_grocery.html">⬅ Back to Grocery Menu</a>
+</div>
+
+<script src="JS/dairy_add.js"></script>
+
+</body>
+</html>

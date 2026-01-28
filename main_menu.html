@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Main Menu | H & A Grocery System</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="css/main_menu.css">
+<link rel="icon" type="image/png" href="Image/Gemini_Generated_Image_66myr66myr66myr6.png">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <img src="Image/Gemini_Generated_Image_66myr66myr66myr6.png">
+        <h1>H & A Grocery System</h1>
+    </div>
+
+    <nav>
+        <a href="home_page.html">Home</a>
+        <a href="main_menu.html">Main Menu</a>
+
+        <div class="dropdown">
+            <a>Categories ▾</a>
+            <div class="dropdown-content">
+                <a href="fruits.html">Fruits</a>
+                <a href="vegetables.html">Vegetables</a>
+                <a href="dairy.html">Dairy</a>
+                <a href="snacks.html">Snacks</a>
+            </div>
+        </div>
+
+        <a href="about_us.html">About</a>
+        <a href="contact_us.html">Contact</a>
+        <a onclick="logout()">Logout</a>
+    </nav>
+</header>
+
+<main>
+    <h2>Main Menu</h2>
+    <p>Select a category to explore our grocery system</p>
+
+    <div class="menu-grid">
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1619566636858-adf3ef46400b">
+            <h3>Fresh Fruits</h3>
+            <p>High quality fresh fruits directly from farms.</p>
+            <button class="menu-btn" onclick="openCategory('fruits.html')">Explore Fruits</button>
+        </div>
+
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1542838132-92c53300491e">
+            <h3>Vegetables</h3>
+            <p>Daily fresh vegetables for healthy living.</p>
+            <button class="menu-btn" onclick="openCategory('vegetables.html')">Explore Vegetables</button>
+        </div>
+
+        <div class="menu-card">
+            <img src="Image/mario-raj-0sz-sfC_ekc-unsplash.jpg">
+            <h3>Dairy Products</h3>
+            <p>Milk, butter, cheese & more dairy items.</p>
+            <button class="menu-btn" onclick="openCategory('dairy.html')">Explore Dairy</button>
+        </div>
+
+        <div class="menu-card">
+            <img src="https://images.unsplash.com/photo-1621939514649-280e2ee25f60">
+            <h3>Snacks & Drinks</h3>
+            <p>Snacks, juices and beverages for everyone.</p>
+            <button class="menu-btn" onclick="openCategory('snacks.html')">Explore Snacks</button>
+        </div>
+    </div>
+</main>
+
+<footer>
+    &copy; 2025 H & A Grocery System | All Rights Reserved
+</footer>
+
+<script src="JS/main_menu.js"></script>
+</body>
+</html>

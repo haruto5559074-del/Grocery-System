@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dairy Products | H & A Grocery System</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="Image/Gemini_Generated_Image_66myr66myr66myr6.png">
+<link rel="stylesheet" href="css/dairy.css">
+</head>
+<body>
+
+<header>
+    <img style="height: 40px; width: 40px;" src="Image/Gemini_Generated_Image_66myr66myr66myr6.png" alt="">
+    <h1 style="margin-left: -450px;">H & A Grocery System</h1>
+    <nav>
+        <a href="home_page.html">Home</a>
+        <a href="main_menu.html">Main Menu</a>
+        <a href="cart.html">🛒 Cart (<span id="cartCount">0</span>)</a>
+        <a href="#" onclick="logout()">Logout</a>
+    </nav>
+</header>
+
+<main>
+    <h2>Dairy Products</h2>
+    <p>Fresh milk, cheese, butter and other dairy essentials</p>
+
+    <div class="dairy-grid" id="dairyDisplayArea">
+
+        <div class="dairy-card">
+            <img src="Image/dairy/milk.jpg" alt="Milk">
+            <h3>Milk</h3>
+            <p>Fresh cow milk</p>
+            <div class="price">120</div>
+            <button class="btn" onclick="addToCart('Milk', 120)">Add to Cart</button>
+        </div>
+
+        <div class="dairy-card">
+            <img src="Image/dairy/butter.jpeg" alt="Butter">
+            <h3>Butter</h3>
+            <p>Unsalted butter</p>
+            <div class="price">250</div>
+            <button class="btn" onclick="addToCart('Butter', 250)">Add to Cart</button>
+        </div>
+
+        <div class="dairy-card">
+            <img src="Image/dairy/cheese.jpeg" alt="Cheese">
+            <h3>Cheese</h3>
+            <p>Cheddar cheese slices</p>
+            <div class="price">300</div>
+            <button class="btn" onclick="addToCart('Cheese', 300)">Add to Cart</button>
+        </div>
+
+        <div class="dairy-card">
+            <img src="Image/dairy/yogurt.jpeg" alt="Yogurt">
+            <h3>Yogurt</h3>
+            <p>Fresh plain yogurt</p>
+            <div class="price">80</div>
+            <button class="btn" onclick="addToCart('Yogurt', 80)">Add to Cart</button>
+        </div>
+
+        <div class="dairy-card">
+            <img src="Image/dairy/cream.jpg" alt="Cream">
+            <h3>Cream</h3>
+            <p>Fresh dairy cream</p>
+            <div class="price">150</div>
+            <button class="btn" onclick="addToCart('Cream', 150)">Add to Cart</button>
+        </div>
+
+        <div class="dairy-card">
+            <img src="Image/dairy/curd.jpeg" alt="Curd">
+            <h3>Curd</h3>
+            <p>Organic curd</p>
+            <div class="price">90</div>
+            <button class="btn" onclick="addToCart('Curd', 90)">Add to Cart</button>
+        </div>
+
+        <div class="dairy-card">
+            <img src="Image/dairy/chedder.jpeg" alt="Cheddar">
+            <h3>Cheddar</h3>
+            <p>Premium cheddar cheese</p>
+            <div class="price">400</div>
+            <button class="btn" onclick="addToCart('Cheddar', 400)">Add to Cart</button>
+        </div>
+
+        <div class="dairy-card">
+            <img src="Image/dairy/ghee.jpeg" alt="Ghee">
+            <h3>Ghee</h3>
+            <p>Pure cow ghee</p>
+            <div class="price">600</div>
+            <button class="btn" onclick="addToCart('Ghee', 600)">Add to Cart</button>
+        </div>
+
+        <div class="dairy-card">
+            <img src="Image/dairy/milk powder.jpeg" alt="Milk Powder">
+            <h3>Milk Powder</h3>
+            <p>Full cream milk powder</p>
+            <div class="price">500</div>
+            <button class="btn" onclick="addToCart('Milk Powder', 500)">Add to Cart</button>
+        </div>
+
+        <div class="dairy-card">
+            <img src="Image/dairy/cream.jpeg" alt="Cream Cheese">
+            <h3>Cream Cheese</h3>
+            <p>Soft cream cheese</p>
+            <div class="price">350</div>
+            <button class="btn" onclick="addToCart('Cream Cheese', 350)">Add to Cart</button>
+        </div>
+
+    </div>
+</main>
+
+<footer>
+    &copy; 2025 H & A Grocery System | All Rights Reserved
+</footer>
+
+<script src="JS/dairy.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Finalize Order | H & A Grocery</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="Image/Gemini_Generated_Image_66myr66myr66myr6.png">
+    <link rel="stylesheet" href="css/money.css">
+</head>
+<body>
+
+    <div class="details-box" id="orderForm">
+        <div class="logo-container">
+            <img style="height: 40px; width: 40px;" src="Image/Gemini_Generated_Image_66myr66myr66myr6.png" alt="Logo">
+        </div>
+        <h2>H & A Grocery System</h2>
+        
+        <div class="input-group">
+            <label>Full Name</label>
+            <input type="text" id="custName" placeholder="Abdullah Safdar & Hira">
+        </div>
+
+        <div class="input-group">
+            <label>Phone Number</label>
+            <input type="tel" id="custPhone" placeholder="03xx-xxxxxxx">
+        </div>
+
+        <div class="input-group">
+            <label>Address</label>
+            <textarea id="custAddress" rows="2" placeholder="Street, Area, City"></textarea>
+        </div>
+
+        <div class="payment-status">
+            <span>💵 CASH ON DELIVERY</span>
+        </div>
+
+        <button class="submit-btn" onclick="placeOrder()">Place Order</button>
+    </div>
+
+    <div id="confirmation" class="details-box" style="animation: none;">
+        <div style="font-size: 3rem; margin-bottom: 10px;">✅</div>
+        <h2 style="margin: 0;">SUCCESS!</h2>
+        <p style="opacity: 0.8; font-size: 0.9rem; line-height: 1.4; margin-top: 10px;">
+            Order received. We will call you at:<br>
+            <span id="displayPhone" style="color: var(--secondary); font-weight: bold;"></span>
+        </p>
+        <button class="submit-btn" onclick="location.href='main_menu.html'">Back to Store</button>
+    </div>
+
+  <script src="JS/money.js"></script>
+</body>
+</html>

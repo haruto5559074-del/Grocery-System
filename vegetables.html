@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Vegetables | H & A Grocery System</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" type="image/png" href="Image/Gemini_Generated_Image_66myr66myr66myr6.png">
+<link rel="stylesheet" href="css/vegetable.css">
+</head>
+<body>
+
+<header>
+    <div style="display:flex; align-items:center;">
+        <img style="height: 40px; width: 40px; margin-right: 15px;" src="Image/Gemini_Generated_Image_66myr66myr66myr6.png" alt="">
+        <h1>H & A Grocery</h1>
+    </div>
+    <nav>
+        <a href="home_page.html">Home</a>
+        <a href="main_menu.html">Main Menu</a>
+        <a href="cart.html">🛒 Cart (<span id="cartCount">0</span>)</a>
+        <a href="#" onclick="logout()">Logout</a>
+    </nav>
+</header>
+
+<main>
+    <h2>Fresh Vegetables</h2>
+    <p>Organic and farm-fresh vegetables delivered to your doorstep</p>
+
+    <div class="veg-grid" id="vegDisplayArea">
+        <div class="veg-card">
+            <img src="Image/vegetable/tomato.jpg" alt="Tomato">
+            <h3>Tomato</h3>
+            <p>Fresh Tomato</p>
+            <div class="price">80</div>
+            <button class="btn" onclick="addToCart('Tomato', 80)">Add to Cart</button>
+        </div>
+
+        <div class="veg-card">
+            <img src="Image/vegetable/potato.jpg" alt="Potato">
+            <h3>Potato</h3>
+            <p>Fresh Potato</p>
+            <div class="price">60</div>
+            <button class="btn" onclick="addToCart('Potato', 60)">Add to Cart</button>
+        </div>
+
+        <div class="veg-card">
+            <img src="Image/vegetable/onion.jpg" alt="Onion">
+            <h3>Onion</h3>
+            <p>Fresh Onion</p>
+            <div class="price">90</div>
+            <button class="btn" onclick="addToCart('Onion', 90)">Add to Cart</button>
+        </div>
+
+        <div class="veg-card">
+            <img src="Image/vegetable/cauli flower.jpg" alt="Cauliflower">
+            <h3>Cauliflower</h3>
+            <p>Fresh Cauliflower</p>
+            <div class="price">120</div>
+            <button class="btn" onclick="addToCart('Cauliflower', 120)">Add to Cart</button>
+        </div>
+
+        <div class="veg-card">
+            <img src="Image/vegetable/capsicum.jpg" alt="Capsicum">
+            <h3>Capsicum</h3>
+            <p>Fresh Capsicum</p>
+            <div class="price">150</div>
+            <button class="btn" onclick="addToCart('Capsicum', 150)">Add to Cart</button>
+        </div>
+
+        <div class="veg-card">
+            <img src="Image/vegetable/carrot.jpg" alt="Carrot">
+            <h3>Carrot</h3>
+            <p>Fresh Carrot</p>
+            <div class="price">100</div>
+            <button class="btn" onclick="addToCart('Carrot', 100)">Add to Cart</button>
+        </div>
+
+        <div class="veg-card">
+            <img src="Image/vegetable/beet root.jpg" alt="Beetroot">
+            <h3>Beetroot</h3>
+            <p>Fresh Beetroot</p>
+            <div class="price">90</div>
+            <button class="btn" onclick="addToCart('Beetroot', 90)">Add to Cart</button>
+        </div>
+
+        <div class="veg-card">
+            <img src="Image/vegetable/brocrooli.jpg" alt="Broccoli">
+            <h3>Broccoli</h3>
+            <p>Fresh Broccoli</p>
+            <div class="price">200</div>
+            <button class="btn" onclick="addToCart('Broccoli', 200)">Add to Cart</button>
+        </div>
+
+        <div class="veg-card">
+            <img src="Image/vegetable/spinach.jpg" alt="Spinach">
+            <h3>Spinach</h3>
+            <p>Fresh Spinach</p>
+            <div class="price">50</div>
+            <button class="btn" onclick="addToCart('Spinach', 50)">Add to Cart</button>
+        </div>
+
+        <div class="veg-card">
+            <img src="Image/vegetable/cucumber.jpg" alt="Cucumber">
+            <h3>Cucumber</h3>
+            <p>Fresh Cucumber</p>
+            <div class="price">60</div>
+            <button class="btn" onclick="addToCart('Cucumber', 60)">Add to Cart</button>
+        </div>
+
+        <div class="veg-card">
+            <img src="Image/vegetable/ladyfinger-jpg.jpg" alt="Ladies Finger">
+            <h3>Ladies Finger</h3>
+            <p>Fresh Ladies Finger</p>
+            <div class="price">80</div>
+            <button class="btn" onclick="addToCart('Ladies Finger', 80)">Add to Cart</button>
+        </div>
+
+        <div class="veg-card">
+            <img src="Image/vegetable/peas.jpg" alt="Green Peas">
+            <h3>Green Peas</h3>
+            <p>Fresh Green Peas</p>
+            <div class="price">90</div>
+            <button class="btn" onclick="addToCart('Green Peas', 90)">Add to Cart</button>
+        </div>
+
+        <div class="veg-card">
+            <img src="Image/vegetable/cabbage.jpg" alt="Cabbage">
+            <h3>Cabbage</h3>
+            <p>Fresh Cabbage</p>
+            <div class="price">70</div>
+            <button class="btn" onclick="addToCart('Cabbage', 70)">Add to Cart</button>
+        </div>
+
+        <div class="veg-card">
+            <img src="Image/vegetable/brinjal.jpg" alt="Brinjal">
+            <h3>Brinjal</h3>
+            <p>Fresh Brinjal</p>
+            <div class="price">80</div>
+            <button class="btn" onclick="addToCart('Brinjal', 80)">Add to Cart</button>
+        </div>
+
+        <div class="veg-card">
+            <img src="Image/vegetable/ginger.jpg" alt="Ginger">
+            <h3>Ginger</h3>
+            <p>Fresh Ginger</p>
+            <div class="price">200</div>
+            <button class="btn" onclick="addToCart('Ginger', 200)">Add to Cart</button>
+        </div>
+
+        <div class="veg-card">
+            <img src="Image/vegetable/garlic.jpg" alt="Garlic">
+            <h3>Garlic</h3>
+            <p>Fresh Garlic</p>
+            <div class="price">220</div>
+            <button class="btn" onclick="addToCart('Garlic', 220)">Add to Cart</button>
+        </div>
+
+        <div class="veg-card">
+            <img src="Image/vegetable/mushroom.jpg" alt="Mushroom">
+            <h3>Mushroom</h3>
+            <p>Fresh Mushroom</p>
+            <div class="price">300</div>
+            <button class="btn" onclick="addToCart('Mushroom', 300)">Add to Cart</button>
+        </div>
+
+        <div class="veg-card">
+            <img src="Image/vegetable/kerala.jpg" alt="Bitter Melon">
+            <h3>Bitter Melon</h3>
+            <p>Fresh Bitter Melon</p>
+            <div class="price">85</div>
+            <button class="btn" onclick="addToCart('Bitter Melon', 85)">Add to Cart</button>
+        </div>
+
+        <div class="veg-card">
+            <img src="Image/vegetable/pumpkin.jpeg" alt="Pumpkin">
+            <h3>Pumpkin</h3>
+            <p>Fresh Pumpkin</p>
+            <div class="price">90</div>
+            <button class="btn" onclick="addToCart('Pumpkin', 90)">Add to Cart</button>
+        </div>
+
+        <div class="veg-card">
+            <img src="Image/vegetable/chilli (1).jpg" alt="Chili">
+            <h3>Chili</h3>
+            <p>Fresh Chili</p>
+            <div class="price">150</div>
+            <button class="btn" onclick="addToCart('Chili', 150)">Add to Cart</button>
+        </div>
+
+    </div>
+</main>
+
+<footer>
+    &copy; 2025 H & A Grocery System | All Rights Reserved
+</footer>
+<script src="JS/vegetable.js"></script>
+
+</body>
+</html>

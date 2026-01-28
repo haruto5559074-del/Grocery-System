@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>H & A Grocery System</title>
+<link rel="icon" type="Image/png" href="Image/Gemini_Generated_Image_66myr66myr66myr6.png">
+<link rel="stylesheet" href="css/home_page.css">
+</head>
+<body>
+<header>
+     <img style="height: 40px; width: 40px;" src="Image/Gemini_Generated_Image_66myr66myr66myr6.png" alt="">
+    <h1>H & A Grocery System</h1>
+    <nav>
+        <span id="userName"></span>
+        <a href="#" onclick="logout()">Logout</a>
+        <a href="about_us.html">About Us</a>
+        <a href="contact_us.html">Contact Us</a>
+        <a href="main_menu.html">Main Menu</a>
+    </nav>
+</header>
+
+<main>
+    <h2>Welcome to H & A Grocery System!</h2>
+    <p>Manage your groceries, check top items, and enjoy shopping with us.</p>
+
+    <!-- Stats Boxes -->
+    <div class="stats-container">
+        <div class="stat-box">
+            <h3>10+</h3>
+            <p>Years Experience</p>
+        </div>
+        <div class="stat-box">
+            <h3>95%</h3>
+            <p>Performance</p>
+        </div>
+        <div class="stat-box">
+            <h3>500+</h3>
+            <p>Top Products Sold</p>
+        </div>
+    </div>
+
+    <!-- Products Section -->
+    <h2>Top Grocery Items</h2>
+    <div class="products">
+        <div class="product-card">
+            <img src="Image/apple.jpg" alt="Apple">
+            <h4>Apple</h4>
+            <p>Rs. 600 / kg</p>
+            <button class="add-btn" onclick="addToCart('Apple')">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="Image/banana.jpeg" alt="Banana">
+            <h4>Banana</h4>
+            <p>Rs. 200 / kg</p>
+            <button class="add-btn" onclick="addToCart('Banana')">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="Image/vegetable/tomato.jpg" alt="Tomato">
+            <h4>Tomato</h4>
+            <p>Rs. 80 / kg</p>
+            <button class="add-btn" onclick="addToCart('Tomato')">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="Image/dairy/milk.jpg" alt="Milk">
+            <h4>Milk</h4>
+            <p>Rs. 120 / liter</p>
+            <button class="add-btn" onclick="addToCart('Milk')">Add to Cart</button>
+        </div>
+        <div class="product-card">
+            <img src="Image/dairy/egg.jpg" alt="Eggs">
+            <h4>Eggs</h4>
+            <p>Rs. 40 / dozen</p>
+            <button class="add-btn" onclick="addToCart('Eggs')">Add to Cart</button>
+        </div>
+    </div>
+</main>
+
+<footer>
+    &copy; 2025 H & A Grocery System. All Rights Reserved.
+</footer>
+
+<script src="JS/home_page.js"></script>
+</body>
+</html>

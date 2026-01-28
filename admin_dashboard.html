@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>H & A Grocery System</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="Image/Gemini_Generated_Image_66myr66myr66myr6.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="css/admin_dashboard.css">
+    <style>
+        /* Naya Button Style agar CSS file mein nahi hai */
+        .btn-records {
+            background: linear-gradient(90deg, #0ea5e9, #22d3ee); /* Cyber Blue Theme */
+            color: white;
+            margin-bottom: 15px;
+        }
+        .btn-records:hover {
+            box-shadow: 0 0 20px rgba(34, 211, 238, 0.4);
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="card">
+    <img style="height: 70px; width: 70px;" src="Image/Gemini_Generated_Image_66myr66myr66myr6.png" alt="Logo">
+    <h1>H & A Grocery</h1>
+    <p>Smart Management System</p>
+
+    <button class="btn btn-view" onclick="checkAccess('User')">
+        <i class="fas fa-shopping-basket"></i> View Website
+    </button>
+
+    <button class="btn btn-records" onclick="location.href='PREVIOUS.html'">
+        <i class="fas fa-clipboard-list"></i> See Records
+    </button>
+
+    <button class="btn btn-admin" onclick="checkAccess('Admin')">
+        <i class="fas fa-plus-circle"></i> Add Grocery (Admin)
+    </button>
+
+    <a class="logout-link" onclick="logout()" style="cursor: pointer;">Logout Account</a>
+
+    <footer>
+        © 2025 H & A Grocery System
+    </footer>
+</div>
+
+<script src="JS/admin_dashboard.js"></script>
+
+</body>
+</html>
